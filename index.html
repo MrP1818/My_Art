@@ -1,0 +1,13 @@
+<a-scene embedded arjs>
+  <a-assets>
+    <a-asset-item id="drone" src="https://cdn.aframe.io/test-models/models/glTF-2.0/virtualcity/VC.gltf"></a-asset-item>
+  </a-assets>
+
+  <a-entity gltf-model="#drone" 
+            position="0 0 -2" 
+            scale="0.01 0.01 0.01"
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 10000">
+  </a-entity>
+
+  <a-entity camera></a-entity>
+</a-scene>
